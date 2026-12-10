@@ -4,7 +4,7 @@
 ---
 
 🎓 **Computer Science Major** | Texas A&M University, Class of 2026  
-📚 **Minor:** Mathematics, Japanese
+📚 **Minors:** Mathematics, Japanese
 💻 **Interests:** Software Development, Game Development, Foreign Language
 
 ---
