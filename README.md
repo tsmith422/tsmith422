@@ -1,4 +1,4 @@
-![Banner](https://github.com/tsmith422/tsmith422/blob/main/Personal-Banner.png)
+![Banner](https://github.com/tsmith422/tsmith422/blob/main/github-banner.jpg)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Open+Sans&weight=500&size=32&duration=4000&color=F7F7F7&width=435&lines=Howdy!+%F0%9F%91%8B%F0%9F%A4%A0;I'm+Taylor+Smith!)](https://git.io/typing-svg)
 ---
